@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastKnow Module Onboarding"
+  short_description: "Backend module onboarding with DDD mental model"
+  default_prompt: "Use $fastknow-module-onboarding to produce a backend onboarding markdown for one module."
